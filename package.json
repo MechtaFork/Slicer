@@ -3,11 +3,11 @@
   "productName": "Slicer CC",
   "version": "0.2.0",
   "description": "Simple slicer for Elegoo Centauri Carbon: three choices for beginners and a reliable send to the printer",
-  "author": "ALEXalesha",
+  "author": "MechtaFork",
   "license": "MIT",
   "private": true,
   "main": "electron/main.js",
-  "homepage": "https://github.com/ALEXalesha/Slicer",
+  "homepage": "https://github.com/MechtaFork/Slicer",
   "scripts": {
     "start": "electron .",
     "test": "node --test --test-concurrency=1 \"tests/core/*.test.js\"",
@@ -29,7 +29,7 @@
   "build": {
     "appId": "com.alexalesha.slicercc",
     "productName": "Slicer CC",
-    "copyright": "Copyright (c) 2026 ALEXalesha",
+    "copyright": "Copyright (c) 2026 MechtaFork",
     "directories": {
       "output": "dist"
     },
